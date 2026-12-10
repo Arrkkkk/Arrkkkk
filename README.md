@@ -193,7 +193,7 @@ My internships span AI at **Deloitte**, software testing in the capital-markets 
       <p><code>Machine Learning</code> <code>Blockchain</code></p>
       <!-- TODO: replace with the real link once the repository is public:
            <a href="https://github.com/Arrkkkk/REPO_NAME"><b>Repository</b></a> -->
-      <p><sub>Repository coming soon</sub></p>
+      <p><sub>Repository currently private</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Arrkkkk/Multi-AI-Chatbot">Multi AI Chatbot</a></h3>
