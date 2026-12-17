@@ -258,7 +258,7 @@ My internships span AI at **Deloitte**, software testing in the capital-markets 
 
 Notes on what I learn while building: software design, AI systems and the engineering decisions behind my projects.
 
-<a href="https://rajitagrawal.medium.com"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
+<a href="https://rajitagrawal.medium.com"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a> <a href="https://rajitagrawal.substack.com"><img src="https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack"></a> <a href="https://dev.to/rajitagrawal"><img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="dev.to"></a> <a href="https://hashnode.com/@rajitagrawal"><img src="https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" alt="Hashnode"></a>
 
 ## GitHub activity
 
@@ -282,8 +282,7 @@ Notes on what I learn while building: software design, AI systems and the engine
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Arrkkkk&bg_color=0D1117&color=C9D1D9&title_color=34D399&line=34D399&point=E6EDF3&area=true&area_color=34D399&hide_border=true&radius=10&custom_title=Contribution%20activity">
-    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Arrkkkk&bg_color=F6F8FA&color=1F2328&title_color=1A7F37&line=1F883D&point=1F2328&area=true&area_color=1F883D&hide_border=true&radius=10&custom_title=Contribution%20activity" alt="Contribution activity graph">
+    <img width="100%" src="https://gitlyy.vercel.app/api/contribution?username=Arrkkkk&hide_border=true" alt="Contribution graph">
   </picture>
 </p>
 
